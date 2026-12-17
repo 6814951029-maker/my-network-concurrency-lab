@@ -89,16 +89,7 @@ python users.py
 
 ---
 
-### 🟢 ตัวอย่างที่ 3: Docker Flask Server + จำลองผู้ใช้
-Flask รับ `POST /button_click` และเขียน log ด้วย `threading.Lock()` เพื่อกันการเขียนไฟล์ชนกัน ส่วน `users.py` สร้าง 10 Thread แทนผู้ใช้ 10 คน แต่ละคนคลิกปุ่มสุ่ม 5 ครั้ง (รวม 50 request)
 
-**ภาพผลลัพธ์ (Terminal ของ users.py และไฟล์ log.txt):**
-![ผลลัพธ์ users.py](./DockerFlask/images/result_users.png)
-![ผลลัพธ์ log.txt](./DockerFlask/images/result_log.png)
-
-*คำอธิบายภาพ: users.py แสดง status 200 ครบทุก request และ log.txt มีบรรทัด `Button N clicked` รวม 50 บรรทัด ตรงกับจำนวนคลิกทั้งหมด*
-
----
 
 ## 🆚 สรุปเปรียบเทียบ
 | หัวข้อ | Multithreading | Asynchronous (asyncio) |
