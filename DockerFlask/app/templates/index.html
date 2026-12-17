@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Click Logger</title>
+</head>
+<body>
+    <h1>Click a Button</h1>
+    <form method="POST" action="/button_click">
+        {% for i in range(1, 6) %}
+        <button name="button" value="{{ i }}">Button {{ i }}</button>
+        {% endfor %}
+    </form>
+</body>
+</html>
